@@ -1,0 +1,15 @@
+{
+  "name": "verve",
+  "version-string": "0.1.0",
+  "description": "Verve Game Engine",
+  "dependencies": [
+    "sdl2",
+    "glfw3",
+    {
+      "name": "imgui",
+      "features": ["glfw-binding", "opengl3-binding"]
+    },
+    "sol2",
+    "catch2"
+  ]
+}

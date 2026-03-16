@@ -1,0 +1,37 @@
+# Build output
+build/
+out/
+cmake-build-*/
+
+# Compiled objects
+*.o
+*.obj
+*.lib
+*.dll
+*.exe
+*.a
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+# IDE / Editor
+.vs/
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# CMake
+CMakeUserPresets.json
+compile_commands.json
+.cache/
+
+# vcpkg
+vcpkg_installed/
+
+# OS
+Thumbs.db
+.DS_Store
